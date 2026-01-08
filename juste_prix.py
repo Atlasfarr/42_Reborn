@@ -11,6 +11,6 @@ while proposition != secret:
 	elif proposition > secret:
 		print("C'est moins !")
 	else:
-		print("Bravo Marie, tu as battu la machine !") 
+		print("Bravo Marie, tu as battu la machine !!") 
 
 
